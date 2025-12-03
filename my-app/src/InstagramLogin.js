@@ -42,15 +42,23 @@ function InstagramLogin() {
 
         <div className="divider">OR</div>
 
-        <a href="#" className="fb-login">
+        {/* FIXED — anchor replaced with button */}
+        <button type="button" className="fb-login">
           Log in with Facebook
-        </a>
+        </button>
 
-        <a href="#" className="forgot">Forgot password?</a>
+        {/* FIXED — anchor replaced with button */}
+        <button type="button" className="forgot">
+          Forgot password?
+        </button>
       </div>
 
       <div className="signup-box">
-        Don't have an account? <a href="#">Sign up</a>
+        Don't have an account?{" "}
+        {/* FIXED — anchor replaced with button */}
+        <button type="button" className="signup-btn">
+          Sign up
+        </button>
       </div>
     </div>
   );
